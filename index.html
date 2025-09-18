@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./Fav-Icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <title>Coffee</title>
+</head>
+<body>
+    <header>
+        <nav class="flex nav">
+            <div class="image-sec flex">
+                <p>Coffee</p>
+                <i class="fa-solid fa-mug-hot"></i>
+            </div>
+            <div class="links flex">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Menu">Menu</a></li>
+                <li><a href="#Review">Review</a></li>
+                <li><a href="#Book">Book</a></li>
+            </div>
+            <button>Book A Table</button>
+        </nav>
+    </header>
+    <main>
+        <section id="hero-section">
+            <div class="top-sec flex">
+                <div class="left-sec flex">
+                    <h2>fresh coffee in the morning</h2>
+                    <button>Buy One Now</button>
+                </div>
+                <div class="right-sec flex">
+                    <img src="./Coffee-main.png" alt="Coffee Main">
+                </div>
+            </div>
+            <div class="bottom-sec flex">
+                <img src="./coffee-1.png" alt="Coffee 1">
+                <img src="./coffee-2.png" alt="Coffee 2">
+                <img src="./coffee-3.png" alt="Coffee 3">
+            </div>
+        </section>
+        <section class="About-us">
+            <div class=" flex">
+                <h1 class="heading">About US <span>Why Choose Us</span></h1>
+            </div>
+            <div class="about-main flex">
+                <div class="left-about flex">
+                    <img src="./about-img.png" alt="About-Image">
+                </div>
+                <div class="right-about flex">
+                    <h2>what's make our coffee special!</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel rerum laboriosam reprehenderit ipsa id repellat odio illum,
+                    voluptas, necessitatibus assumenda adipisci. Hic, maiores iste? Excepturi illo dolore mollitia qui quia.</p>
+                    
+                    <button>Read More</button>
+
+                    <div class="flex boxes-three ">
+                        <div class="boxes">
+                            <img src="./about-icon-1.png" alt="">
+                            <p>quality coffee</p>
+                        </div>
+                        <div class="boxes">
+                            <img src="./about-icon-2.png" alt="">
+                            <p>our branches</p>
+                        </div>
+                        <div class="boxes">
+                            <img src="./about-icon-3.png" alt="">
+                            <p>free delivery</p>
+                        </div>
+                    </div>
+                
+                </div>
+            </div>
+        </section>
+        <section class="Menu">
+            <div class=" flex">
+                <h1 class="heading">Our Menu <span id="menu-span">Popular Menu</span></h1>
+            </div>
+            <div class="menu-boxes">
+                <div class="menubox flex">
+                    <div class="menuboxes flex">
+                        <img src="./menu-1.png" alt="menu-1">
+                        <div class="text-layout flex">
+                            <h3>Our Special Coffee</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur, sed.</p>
+                            <span>$8.99</span>
+                        </div>
+                    </div>
+                    <div class="menuboxes flex">
+                        <img src="./menu-2.png" alt="menu-1">
+                        <div class="text-layout flex">
+                            <h3>Our Special Coffee</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur, sed.</p>
+                            <span>$8.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-boxes">
+                <div class="menubox flex">
+                    <div class="menuboxes flex">
+                        <img src="./menu-3.png" alt="menu-1">
+                        <div class="text-layout flex">
+                            <h3>Our Special Coffee</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur, sed.</p>
+                            <span>$8.99</span>
+                        </div>
+                    </div>
+                    <div class="menuboxes flex">
+                        <img src="./menu-4.png" alt="menu-1">
+                        <div class="text-layout flex">
+                            <h3>Our Special Coffee</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur, sed.</p>
+                            <span>$8.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-boxes">
+                <div class="menubox flex">
+                    <div class="menuboxes flex">
+                        <img src="./menu-5.png" alt="menu-1">
+                        <div class="text-layout flex">
+                            <h3>Our Special Coffee</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur, sed.</p>
+                            <span>$8.99</span>
+                        </div>
+                    </div>
+                    <div class="menuboxes flex">
+                        <img src="./menu-6.png" alt="menu-1">
+                        <div class="text-layout flex">
+                            <h3>Our Special Coffee</h3>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur, sed.</p>
+                            <span>$8.99</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="Reviews">
+            <div class=" flex">
+                <h1 class="heading">Reviews<span id="review-span">What People Says</span></h1>
+            </div>
+            <swiper-container class="mySwiper" pagination="true" pagination-clickable="auto" space-between="30" slides-per-view="2">
+                <swiper-slide>
+                    <div class="review flex ">
+                        <div class="review-cards flex ">
+                            <i class="fa-solid fa-quote-left left-quote"></i>
+                            <i class="fa-solid fa-quote-right right-quote"></i>
+                            <img src="./pic-1.png" alt="">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo, earum quis dolorem quaerat tenetur
+                                illum.</p>
+                            <h3>john deo</h3>
+                            <p>satisfied client</p>
+                        </div>
+                    </div>
+                </swiper-slide>
+
+                <swiper-slide>
+                    <div class="review flex ">
+                        <div class="review-cards flex ">
+                            <i class="fa-solid fa-quote-left left-quote"></i>
+                            <i class="fa-solid fa-quote-right right-quote"></i>
+                            <img src="./pic-2.png" alt="">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo, earum quis dolorem quaerat tenetur
+                                illum.</p>
+                            <h3>john deo</h3>
+                            <p>satisfied client</p>
+                        </div>
+                    </div>
+                </swiper-slide>
+
+
+                <swiper-slide>
+                    <div class="review flex ">
+                        <div class="review-cards flex ">
+                            <i class="fa-solid fa-quote-left left-quote"></i>
+                            <i class="fa-solid fa-quote-right right-quote"></i>
+                            <img src="./pic-3.png" alt="">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo, earum quis dolorem quaerat tenetur
+                                illum.</p>
+                            <h3>john deo</h3>
+                            <p>satisfied client</p>
+                        </div>
+                    </div>
+                </swiper-slide>
+
+                <swiper-slide>
+                    <div class="review flex ">
+                        <div class="review-cards flex ">
+                            <i class="fa-solid fa-quote-left left-quote"></i>
+                            <i class="fa-solid fa-quote-right right-quote"></i>
+                            <img src="./pic-4.png" alt="">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo, earum quis dolorem quaerat tenetur
+                                illum.</p>
+                            <h3>john deo</h3>
+                            <p>satisfied client</p>
+                        </div>
+                    </div>
+                </swiper-slide>
+
+                <swiper-slide>
+                    <div class="review flex ">
+                        <div class="review-cards flex ">
+                            <i class="fa-solid fa-quote-left left-quote"></i>
+                            <i class="fa-solid fa-quote-right right-quote"></i>
+                            <img src="./pic-1.png" alt="">
+                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quo, earum quis dolorem quaerat tenetur
+                                illum.</p>
+                            <h3>john deo</h3>
+                            <p>satisfied client</p>
+                        </div>
+                    </div>
+                </swiper-slide>
+            </swiper-container>  
+        </section>
+
+        <section class="Book">
+            <div class=" flex">
+                <h1 class="heading">Booking<span id="book-span">Reserve A Table</span></h1>
+            </div>
+            <div class="book-form">
+                <form action="">
+                    <input type="text" placeholder="Name" class="input-field">
+                    <input type="email" placeholder="Email" class="input-field">
+                    <input type="number" placeholder="Number" class="input-field">
+                    <textarea name="message" placeholder="Message" class="input-field" cols="30" rows="10"></textarea>
+                    <button type="submit" class="Button">Send Message</button>
+                    </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer ">
+    
+        <div class="big-footer flex">
+            <div class="four-footer">
+                <h3>Our Branches</h3>
+                <ul>
+                    <li><i class="fa-solid fa-arrow-right"></i> India</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> USA</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> France</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Africa</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Japan</li>
+                </ul>
+            </div>
+            
+            <div class="four-footer">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><i class="fa-solid fa-arrow-right"></i> Home</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> About</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Menu</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Review</li>
+                    <li><i class="fa-solid fa-arrow-right"></i> Book</li>
+                </ul>
+            </div>
+            
+            <div class="four-footer">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li><i class="fa-solid fa-phone-flip"></i> +91-999-999-9999</li>
+                    <li><i class="fa-solid fa-phone-flip"></i> +91-999-999-9999</li>
+                    <li><i class="fa-solid fa-envelope"></i> coffee@shop.com</li>
+                    <li><i class="fa-solid fa-envelope"></i> Indore Vijay Nagar</li>
+                </ul>
+            </div>
+            
+            <div class="four-footer">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li><i class="fa-brands fa-facebook-f"></i> Facebook</li>
+                    <li><i class="fa-brands fa-twitter"></i> Twitter</li>
+                    <li><i class="fa-brands fa-instagram"></i> Instagram</li>
+                    <li><i class="fa-brands fa-linkedin-in"></i> LinkedIn</li>
+                </ul>
+                </div>
+        </div>
+        <div class="footer-text">created by <span id="text-footer">mr. Akshat Yadav</span> | all rights reserved</div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>   
+</body>
+</html>
